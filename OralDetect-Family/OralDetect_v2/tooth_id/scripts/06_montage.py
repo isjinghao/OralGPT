@@ -23,13 +23,14 @@ def main():
     ap.add_argument("--title")
     ap.add_argument("--cols", type=int, default=4)
     ap.add_argument("--strip", default="", help="text removed from the captions")
+    ap.add_argument("--cell", type=int, nargs=2, default=[960, 720], metavar=("W", "H"), help="cell size; use a wide one for panoramic images")
     args = ap.parse_args()
 
     files = sorted(Path(args.dir).glob(args.glob))
     if args.order:
         rank = {l.split("\t")[0]: i for i, l in enumerate(Path(args.order).read_text().splitlines()[1:])}
         files.sort(key=lambda p: rank.get(p.stem.replace(args.strip, ""), len(rank)))
-    print("wrote", montage(files, args.out, args.cols, title=args.title, strip=args.strip), "from", len(files), "images")
+    print("wrote", montage(files, args.out, args.cols, cell=tuple(args.cell), title=args.title, strip=args.strip), "from", len(files), "images")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,32 @@
+# Dataset config: panoramic radiographs with a human FDI number on every tooth (pooled sources).
+# Read by scripts/09_prepare_coco_fdi.py; every later step only needs `yolo_root`.
+# Paths are relative to `data_root` in ../../../root_paths.yaml; a source's `root` is relative to `raw_root`.
+name: pano_fdi
+
+raw_root:  raw_datas/OralDetect/new_candidates_2026-11
+yolo_root: processed_datas/OralDetect_Family/v2/tooth_id/pano_fdi_yolo
+
+# Each source is COCO with category_id = FDI code (made by <raw_root>/_meta/convert_pano_det.py).
+# `tag` becomes the middle of the image stem (pano_<tag>_<id>) and the per-source row of the report,
+# so it must not contain an underscore.
+sources:
+  - {tag: dentex, root: 19_dentex,             annotations: det/instances_all.json}   # 634 images
+  - {tag: zhou,   root: 20_zhou_dual_labeled,  annotations: det/instances_all.json}   # 500
+  - {tag: hitl,   root: 21_humans_in_the_loop, annotations: det/instances_all.json}   # 595 with teeth
+
+# The source kept out of training entirely; written to its own yolo_root with every image in `test`.
+external_config: configs/data/pano_fdi_external.yaml
+
+# Image-level: no patient id is published. Near-identical images count as one unit.
+split:
+  seed: 0
+  ratios: {train: 0.8, val: 0.1, test: 0.1}
+
+# Two images are the same picture when their 256-bit difference hashes differ in at most this many bits.
+duplicates:
+  max_bits: 10
+
+# Stored once as JPEGs with the long side capped here, which must stay >= the training `imgsz`.
+image:
+  max_side: 1280
+  jpeg_quality: 92

@@ -24,18 +24,20 @@ def main():
     ap.add_argument("--model", required=True)
     ap.add_argument("--split", default="test")
     ap.add_argument("--name")
+    ap.add_argument("--out-name", help="folder under the run dir (default: eval_<split>); set it for a second test set")
     ap.add_argument("--n", type=int, default=20)
     ap.add_argument("--worst", action="store_true")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--prefix", default="", help="only images whose stem starts with this (one source of a pooled set)")
     ap.add_argument("--out", help="output folder (default: <run_dir>/eval_<split>/viz or viz_worst)")
     args = ap.parse_args()
 
     data, model = load_data_cfg(args.data), load_model_cfg(args.model)
     if args.name:
         model["name"] = args.name
-    root, out = Path(data["yolo_root"]), run_dir(model) / f"eval_{args.split}"
+    root, out = Path(data["yolo_root"]), run_dir(model) / (args.out_name or f"eval_{args.split}")
     thr = model["eval"]["match_iou"]
-    preds = [json.loads(l) for l in open(out / "predictions.jsonl")]
+    preds = [p for p in map(json.loads, open(out / "predictions.jsonl")) if p["stem"].startswith(args.prefix)]
 
     def gt(p):
         return read_label(root / "labels" / args.split / f"{p['stem']}.txt", *p["size"])

@@ -1,0 +1,12 @@
+# Dataset config: the panoramic source held out of pano_fdi.yaml as an external test.
+# Built by scripts/09_prepare_coco_fdi.py --data configs/data/pano_fdi.yaml; only `test` exists.
+# Evaluate with: DATA=configs/data/pano_fdi_external.yaml bash launch/submit.sh 03_evaluate
+# Paths are relative to `data_root` in ../../../root_paths.yaml.
+name: pano_fdi_external
+
+raw_root:  raw_datas/OralDetect/new_candidates_2026-11
+yolo_root: processed_datas/OralDetect_Family/v2/tooth_id/pano_fdi_external_yolo
+
+# Adnan & Umer OPG set (Zenodo 10538750): 250 images from three folders, not part of TED3 / MMOral.
+sources:
+  - {tag: adnan, root: 22_adnan_opg, annotations: det/instances_all.json}

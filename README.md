@@ -14,6 +14,8 @@
     <br>
     <a href="https://arxiv.org/abs/2605.27378"><b>[arXiv'26]OralAgent</b></a>
     &ensp;·&ensp;
+    <a href="https://arxiv.org/abs/2611.36898"><b>[arXiv'26]OralDetect</b></a>
+    &ensp;·&ensp;
     <a href="https://doi.org/10.1038/s41746-026-03385-9"><b>[npj Digit. Med.'26]PlaqueSAM</b></a>
     &ensp;·&ensp;
     <b>OralFlow</b>
@@ -67,6 +69,7 @@
 
 ## News
 
+- **[2026-11-27]** 🔥 Our paper of **OralDetect** has been released on [arXiv](https://arxiv.org/abs/2611.36898).
 - **[2026-11-22]** 📝 The **OralGPT-Family Technical Report Template** (LaTeX, arXiv-ready, pdfLaTeX/Overleaf) has been released in [OralGPT-Family-Template](./OralGPT-Family-Template/). 👏 Welcome to use it for OralGPT-Family reports.
 - **[2026-10-11]** 🎉 **PlaqueSAM** has been published in **npj Digital Medicine**: [Photography-based dental plaque detection and report generation among preschool children using PlaqueSAM](https://www.nature.com/articles/s41746-026-03385-9). Code: [isjinghao/PlaqueSAM](https://github.com/isjinghao/PlaqueSAM).
 - **[2026-09-01]** 🔥 **OralFlow** is coming soon...
@@ -96,7 +99,7 @@ Specialist and general models in the OralGPT family. PlaqueSAM lives in its own 
 | **OralGPT-Plus** | Learns to use visual tools via reinforcement learning for panoramic X-ray analysis | [CVPR 2026](https://arxiv.org/abs/2603.06366) | [OralGPT-Plus](./OralGPT-Plus/) |
 | **OralAgent** | Interactive dental image analysis with reasoning, tools, and knowledge | [arXiv 2026](https://arxiv.org/abs/2605.27378) | [Paper](https://arxiv.org/abs/2605.27378) |
 | **OralGPT-CMF** | Fine-tuned multimodal model for oral and maxillofacial cases | Ongoing | [HF](https://huggingface.co/OralGPT/OralGPT-CMF-v1) · [OralGPT-CMF](./OralGPT-CMF/) |
-| **OralDetect** | Open-vocabulary detector across five imaging modalities, with a one-prompt finetuning skill | Released | [HF](https://huggingface.co/OralGPT/OralDetect-Family) · [OralDetect](./OralDetect-Family/OralDetect/) · [Skill](./OralDetect-Family/OralDetect/skills/oraldetect-finetune/) |
+| **OralDetect** | Open-vocabulary detector across five imaging modalities, with a one-prompt finetuning skill | [arXiv 2026](https://arxiv.org/abs/2611.36898) | [HF](https://huggingface.co/OralGPT/OralDetect-Family) · [OralDetect](./OralDetect-Family/OralDetect/) · [Skill](./OralDetect-Family/OralDetect/skills/oraldetect-finetune/) |
 | **PlaqueSAM** | Plaque detection and visual report generation from smartphone photos of preschool children | [npj Digital Medicine 2026](https://doi.org/10.1038/s41746-026-03385-9) | [GitHub](https://github.com/isjinghao/PlaqueSAM) |
 | **OralGPT-X** | Oral image generation and translation for CBCT, MRI, and orthognathic imaging | Ongoing | [OralGPT-X](./OralGPT-X/) |
 | **OralGPT-V** | Oral world model | In progress | [OralGPT-V](./OralGPT-V/) |
@@ -147,6 +150,12 @@ Evaluation steps for MMOral-OPG-Bench are in [MMOral-Bench-EvalKit](./MMOral-Ben
 If you find our work helpful, please cite us:
 
 ```bibtex
+@article{dai2026oraldetect,
+  title={OralDetect: An Open and Unified Model Family for Multi-Modality Dental Object Detection},
+  author={Dai, Siyuan and Hao, Jing and Bao, Jiahao and Lu, Xinpeng and Fan, Yuxuan and You, Liang and Li, Shuaibo and Huang, Jie and Hu, Ming and Hung, Kuo Feng and Zhan, Liang},
+  journal={arXiv preprint arXiv:2611.36898},
+  year={2026}
+}
 @article{hao2026plaquesam,
   title={Photography-based dental plaque detection and report generation among preschool children using PlaqueSAM},
   author={Hao, Jing and Guo, Kaixin and Shan, Zhiyi and Yang, Yanqi and Tsoi, James Kit Hon and Lam, Phoebe Pui Ying and Hung, Kuo Feng},

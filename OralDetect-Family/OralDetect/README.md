@@ -2,6 +2,8 @@
 
 Open-vocabulary dental object detection.
 
+📄 Paper: [OralDetect: An Open and Unified Model Family for Multi-Modality Dental Object Detection](https://arxiv.org/abs/2611.36898) (arXiv 2611.36898)
+
 The class name is the classifier, the model can detect the class that was never trained on, just add the name to the vocabulary file.
 
 > 🛠️ **Finetune on your own data with one prompt.** This repo ships an agent skill,
@@ -227,4 +229,17 @@ With `evaluator: coco` you get standard COCO mAP. Re-score any prediction file o
 
 ```bash
 python tools/per_modality_eval.py your_data/instances_test.json <run>/preds.bbox.json
+```
+
+## Citation
+
+If you find OralDetect helpful, please cite:
+
+```bibtex
+@article{dai2026oraldetect,
+  title={OralDetect: An Open and Unified Model Family for Multi-Modality Dental Object Detection},
+  author={Dai, Siyuan and Hao, Jing and Bao, Jiahao and Lu, Xinpeng and Fan, Yuxuan and You, Liang and Li, Shuaibo and Huang, Jie and Hu, Ming and Hung, Kuo Feng and Zhan, Liang},
+  journal={arXiv preprint arXiv:2611.36898},
+  year={2026}
+}
 ```

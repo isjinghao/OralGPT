@@ -23,6 +23,7 @@ def main():
     ap.add_argument("--model", required=True)
     ap.add_argument("--split", default="test")
     ap.add_argument("--name")
+    ap.add_argument("--out-name", help="folder under the run dir (default: eval_<split>); set it for a second test set")
     ap.add_argument("--weights", help="default: <run_dir>/weights/best.pt")
     args = ap.parse_args()
 
@@ -31,7 +32,7 @@ def main():
         model["name"] = args.name
     rd, root = run_dir(model), Path(data["yolo_root"])
     weights = args.weights or rd / "weights" / "best.pt"
-    out = rd / f"eval_{args.split}"
+    out = rd / (args.out_name or f"eval_{args.split}")
     out.mkdir(parents=True, exist_ok=True)
 
     # (a) mAP, per-class-aware, straight from ultralytics
