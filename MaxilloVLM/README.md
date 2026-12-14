@@ -1,8 +1,8 @@
-# OralGPT-CMF
+# MaxilloVLM
 
 ## Overview
 
-**OralGPT-CMF** provides tools for multimodal oral and maxillofacial clinical question answering: clinical-data preparation, Qwen3.5-9B LoRA fine-tuning, multi-turn answer generation, and reference-based AI scoring.
+**MaxilloVLM** provides tools for multimodal oral and maxillofacial clinical question answering: clinical-data preparation, Qwen3.5-9B LoRA fine-tuning, multi-turn answer generation, and reference-based AI scoring.
 
 The workflow covers three components:
 
@@ -39,7 +39,7 @@ On another host, update the environment, model, dataset, and output paths in the
 Run the examples below from this subproject directory:
 
 ```bash
-cd /root/autodl-tmp/OralGPT/OralGPT-CMF
+cd /root/autodl-tmp/OralGPT/MaxilloVLM
 export PATH=/root/autodl-tmp/venvs/qwen35_sft/bin:$PATH
 ```
 
@@ -47,7 +47,7 @@ export PATH=/root/autodl-tmp/venvs/qwen35_sft/bin:$PATH
 
 ### Model endpoints
 
-Create `.env` in `OralGPT-CMF/`. API answer generation and scoring use OpenAI-compatible endpoints. By default, scoring reads the same API key and base URL as answer generation; select the judge model separately with `--judge-model`.
+Create `.env` in `MaxilloVLM/`. API answer generation and scoring use OpenAI-compatible endpoints. By default, scoring reads the same API key and base URL as answer generation; select the judge model separately with `--judge-model`.
 
 ```dotenv
 ANSWER_OPENAI_API_KEY=your_api_key
@@ -61,7 +61,7 @@ Use an endpoint and model that support the requested task. Only send clinical da
 
 Prepare these local inputs before rebuilding the SFT datasets:
 
-| Input | Location relative to `OralGPT-CMF/` |
+| Input | Location relative to `MaxilloVLM/` |
 | --- | --- |
 | First VQA source | `VQA140_final.json` |
 | Media for the first source | `../OralFlow/validation/` |

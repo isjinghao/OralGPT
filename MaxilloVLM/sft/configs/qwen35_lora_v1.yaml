@@ -18,7 +18,7 @@ freeze_multi_modal_projector: true
 ### dataset
 dataset: oralcmf_sft_train
 eval_dataset: oralcmf_sft_validation
-dataset_dir: /root/autodl-tmp/OralGPT/OralGPT-CMF/sft/data/question_rules
+dataset_dir: /root/autodl-tmp/OralGPT/MaxilloVLM/sft/data/turn_level
 template: qwen3_5_nothink
 cutoff_len: 16384
 overwrite_cache: true
@@ -26,7 +26,7 @@ preprocessing_num_workers: 16
 dataloader_num_workers: 4
 
 ### output
-output_dir: /root/autodl-tmp/OralGPT/OralGPT-CMF/sft/models/qwen3_5_9b_lora_turn_level_v3
+output_dir: /root/autodl-tmp/OralGPT/MaxilloVLM/sft/models/qwen3_5_9b_lora_turn_level
 logging_steps: 5
 save_steps: 100
 save_total_limit: 3

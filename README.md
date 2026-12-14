@@ -98,7 +98,7 @@ Specialist and general models in the OralGPT family. PlaqueSAM lives in its own 
 | **OralGPT-Omni** | Versatile dental MLLM across intraoral photos and video, radiographs, histopathology, and text | [CVPR 2026](https://arxiv.org/abs/2511.22055) | [HF](https://huggingface.co/OralGPT/OralGPT-Omni-7B-Instruct) · [MMOral-Omni](./MMOral-Omni/) |
 | **OralGPT-Plus** | Learns to use visual tools via reinforcement learning for panoramic X-ray analysis | [CVPR 2026](https://arxiv.org/abs/2603.06366) | [OralGPT-Plus](./OralGPT-Plus/) |
 | **OralAgent** | Interactive dental image analysis with reasoning, tools, and knowledge | [arXiv 2026](https://arxiv.org/abs/2605.27378) | [Paper](https://arxiv.org/abs/2605.27378) |
-| **OralGPT-CMF** | Fine-tuned multimodal model for oral and maxillofacial cases | Ongoing | [HF](https://huggingface.co/OralGPT/OralGPT-CMF-v1) · [OralGPT-CMF](./OralGPT-CMF/) |
+| **MaxilloVLM** | Fine-tuned multimodal model for oral and maxillofacial cases | Ongoing | [HF](https://huggingface.co/OralGPT/OralGPT-CMF-v1) · [MaxilloVLM](./MaxilloVLM/) |
 | **OralDetect** | Open-vocabulary detector across five imaging modalities, with a one-prompt finetuning skill | [arXiv 2026](https://arxiv.org/abs/2611.36898) | [HF](https://huggingface.co/OralGPT/OralDetect-Family) · [OralDetect](./OralDetect-Family/OralDetect/) · [Skill](./OralDetect-Family/OralDetect/skills/oraldetect-finetune/) |
 | **PlaqueSAM** | Plaque detection and visual report generation from smartphone photos of preschool children | [npj Digital Medicine 2026](https://doi.org/10.1038/s41746-026-03385-9) | [GitHub](https://github.com/isjinghao/PlaqueSAM) |
 | **OralGPT-X** | Oral image generation and translation for CBCT, MRI, and orthognathic imaging | Ongoing | [OralGPT-X](./OralGPT-X/) |
@@ -134,7 +134,7 @@ Evaluation steps for MMOral-OPG-Bench are in [MMOral-Bench-EvalKit](./MMOral-Ben
 | [MMOral-OPG](./MMOral-OPG/) | Panoramic X-ray data generation (attributes, chat, reports, VQA) |
 | [MMOral-Omni](./MMOral-Omni/) | Multi-modality data for OralGPT-Omni |
 | [OralGPT-Plus](./OralGPT-Plus/) | OralGPT-Plus training and DentalProbe data tools |
-| [OralGPT-CMF](./OralGPT-CMF/) | OralGPT-CMF inference |
+| [MaxilloVLM](./MaxilloVLM/) | MaxilloVLM inference |
 | [OralGPT-X](./OralGPT-X/) | Generation data scripts and OralGPT-X-Bench |
 | [OralGPT-V](./OralGPT-V/) | Oral world model |
 | [OralDetect](./OralDetect-Family/OralDetect/) | Open-vocabulary detection: inference, evaluation, finetuning, and the `oraldetect-finetune` agent skill that runs a finetune end to end from one prompt |

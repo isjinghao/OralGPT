@@ -12,13 +12,13 @@ lora_rank: 16
 lora_alpha: 32
 lora_dropout: 0.05
 lora_target: all
-freeze_vision_tower: true
-freeze_multi_modal_projector: true
+freeze_vision_tower: false
+freeze_multi_modal_projector: false
 
 ### dataset
 dataset: oralcmf_sft_train
 eval_dataset: oralcmf_sft_validation
-dataset_dir: /root/autodl-tmp/OralGPT/OralGPT-CMF/sft/data/turn_level
+dataset_dir: /root/autodl-tmp/OralGPT/MaxilloVLM/sft/data/turn_level
 template: qwen3_5_nothink
 cutoff_len: 16384
 overwrite_cache: true
@@ -26,7 +26,7 @@ preprocessing_num_workers: 16
 dataloader_num_workers: 4
 
 ### output
-output_dir: /root/autodl-tmp/OralGPT/OralGPT-CMF/sft/models/qwen3_5_9b_lora_turn_level
+output_dir: /root/autodl-tmp/OralGPT/MaxilloVLM/sft/models/qwen3_5_9b_lora_turn_level_v2
 logging_steps: 5
 save_steps: 100
 save_total_limit: 3

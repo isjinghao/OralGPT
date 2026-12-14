@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate strict multi-turn answers from OpenAI-compatible API models on the OralGPT-CMF test patients.
+"""Generate strict multi-turn answers from OpenAI-compatible API models on the MaxilloVLM test patients.
 
 The prompt matches the fine-tuned model rollout: the dataset system context plus the model's own prior
 answers as the clinical record, and the current question with only the current turn's images.

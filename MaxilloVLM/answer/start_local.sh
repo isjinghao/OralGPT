@@ -3,7 +3,7 @@
 # Resumable: rerun the same command after an interruption.
 # Usage: bash answer/start_local.sh [output_model] [adapter_dir|none] [max_new_tokens] [num_shards]
 #   v0 (base):      bash answer/start_local.sh            (= qwen3.5-9b-v0 none 4096 3)
-#   v1 (finetuned): bash answer/start_local.sh qwen3.5-9b-v1 /root/autodl-tmp/OralGPT/OralGPT-CMF/sft/models/qwen3_5_9b_lora_turn_level 2048
+#   v1 (finetuned): bash answer/start_local.sh qwen3.5-9b-v1 /root/autodl-tmp/OralGPT/MaxilloVLM/sft/models/qwen3_5_9b_lora_turn_level 2048
 # Logs: output/logs/<session>.log      Attach: screen -r <session>
 set -euo pipefail
 
